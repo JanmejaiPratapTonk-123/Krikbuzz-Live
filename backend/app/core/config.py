@@ -40,7 +40,10 @@ class Settings(BaseSettings):
     admin_name: str = "Match Admin"
 
     # CORS
-    cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000"
+    cors_origins: str = (
+        "https://krikbuzz-live-rho-swart.vercel.app,"
+        "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000"
+    )
 
     # Gemini AI
     gemini_api_key: str = ""

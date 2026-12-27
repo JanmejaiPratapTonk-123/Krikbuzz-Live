@@ -40,7 +40,9 @@ async def test_websocket_sequential_and_reconnect_replay(app_ctx):
 
         # Client connects with since=2 -> must receive 3, 4, 5 then live 6, 7
         uri = f"ws://127.0.0.1:{port}/ws?matchId=demo&since=2"
-        async with websockets.connect(uri) as ws:
+        async with websockets.connect(
+            uri, origin="https://krikbuzz-live-rho-swart.vercel.app"
+        ) as ws:
             replayed = []
             for _ in range(3):
                 msg = json.loads(await asyncio.wait_for(ws.recv(), timeout=3.0))

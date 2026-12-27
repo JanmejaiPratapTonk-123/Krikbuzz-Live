@@ -47,7 +47,7 @@ services:
       JWT_SECRET: ${JWT_SECRET:-change-this-production-secret-key-at-least-32-chars}
       ADMIN_EMAIL: ${ADMIN_EMAIL:-}
       ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
-      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost,http://localhost:80,http://localhost:5173}
+      CORS_ORIGINS: ${CORS_ORIGINS:-https://krikbuzz-live-rho-swart.vercel.app,http://localhost,http://localhost:80,http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
       SIMULATOR_ENABLED: ${SIMULATOR_ENABLED:-true}
